@@ -1,0 +1,105 @@
+[
+  {
+    "platform": "Instagram",
+    "category": "Spam et pratiques trompeuses",
+    "rule_name": "Interactions artificielles",
+    "description": "Instagram n\"autorise aucune pratique visant à augmenter artificiellement le nombre de vues, de \"J\"aime\", de commentaires ou d\"autres métriques par l\"utilisation de systèmes automatisés ou par la diffusion de vidéos auprès de spectateurs non avertis. Les contenus dont l\"unique but est de provoquer l\"engagement des spectateurs (vues, \"J\"aime\", commentaires, etc.) sont également interdits.",
+    "consequences": [
+      "Suppression du contenu et envoi d\"un e-mail d\"information.",
+      "Si c\"est la première fois, une mise en garde sans sanction pour la chaîne. Possibilité de suivre une formation pour que la mise en garde expire après 90 jours.",
+      "Si trois avertissements en 90 jours, la chaîne peut être clôturée.",
+      "Clôture de la chaîne ou du compte en cas d\"infractions répétées, d\"abus grave ou si la chaîne a été créée pour enfreindre les règles."
+    ],
+    "examples": [
+      "Témoignage vidéo dans lequel un créateur achète du trafic artificiel pour sa chaîne auprès d\"un service tiers.",
+      "Vidéo dans laquelle un créateur renvoie vers le site d\"un fournisseur de trafic artificiel tiers dans le but de faire la promotion ou l\"éloge du service.",
+      "Vidéo dont l\"objectif est d\"obliger ou d\"inciter les spectateurs à regarder une autre vidéo par des moyens trompeurs.",
+      "Chaîne dont le but principal est de fournir des interactions et du trafic artificiels, ou de faire la promotion d\"entreprises qui existent à cette seule fin."
+    ],
+    "source_url": "https://www.Instagram.com/intl/ALL_fr/howInstagramworks/policies/community-guidelines/"
+  },
+  {
+    "platform": "Instagram",
+    "category": "Spam et pratiques trompeuses",
+    "rule_name": "Usurpation d\"identité",
+    "description": "Il est interdit de publier du contenu destiné à usurper l\"identité d\"une personne ou d\"une chaîne sur Instagram. Instagram assure également le respect des droits des titulaires de marques. Une chaîne ou un contenu peuvent être interdits s\"ils sont source de confusion quant à l\"origine des produits et services qui y sont présentés.",
+    "consequences": [
+      "Si votre contenu enfreint ce règlement, Instagram peut clôturer votre chaîne ou votre compte."
+    ],
+    "examples": [
+      "Chaînes avec le même nom ou identifiant, et la même image qu\"une autre chaîne, la seule différence étant un espace ajouté dans le nom ou un zéro remplaçant la lettre O.",
+      "Chaînes utilisant le véritable nom, le nom d\"utilisateur, les images, la marque, le logo ou d\"autres informations personnelles d\"une tierce personne dans le but de tromper le public et de se faire passer pour cette personne.",
+      "Chaînes configurées avec le nom et l\"image d\"une personne pour prétendre que cette personne publie du contenu sur la chaîne.",
+      "Chaînes configurées avec le nom et l\"image d\"une personne, qui publient des commentaires sur d\"autres chaînes en se faisant passer pour cette personne.",
+      "Chaînes prétendant être un \"compte de fan\" dans sa description, mais qui ne l\"indiquent pas clairement dans leur nom ou leur identifiant, ou qui se font passer pour une autre chaîne et remettent en ligne ses contenus.",
+      "Chaînes qui usurpent l\"identité d\"une chaîne d\"information."
+    ],
+    "source_url": "https://www.Instagram.com/intl/ALL_fr/howInstagramworks/policies/community-guidelines/"
+  },
+  {
+    "platform": "Instagram",
+    "category": "Spam et pratiques trompeuses",
+    "rule_name": "Liens externes",
+    "description": "Les liens qui redirigent les utilisateurs vers un contenu qui enfreint le Règlement de la communauté ne sont pas autorisés sur Instagram.",
+    "consequences": [
+      "Suppression du contenu et envoi d\"un e-mail d\"information.",
+      "Si c\"est la première fois, une mise en garde sans sanction pour la chaîne. Possibilité de suivre une formation pour que la mise en garde expire après 90 jours.",
+      "Si trois avertissements en 90 jours, la chaîne pourra être clôturée.",
+      "Clôture de la chaîne ou du compte en cas d\"infractions répétées, d\"abus grave ou si la chaîne a été créée pour enfreindre les règles."
+    ],
+    "examples": [
+      "Liens vers des sites pornographiques.",
+      "Liens vers des sites Web ou des applications qui installent des logiciels malveillants ou des logiciels indésirables.",
+      "Liens vers des sites Web ou des applications dont le but est d\"obtenir les identifiants de connexion d\"un utilisateur, ses informations financières, etc.",
+      "Liens vers des sites Web, des applications ou d\"autres sources qui permettent d\"accéder illégalement à des contenus audio ou audiovisuels, à des jeux vidéo, à des logiciels ou à des services de streaming qui sont normalement payants.",
+      "Liens vers des sites Web qui cherchent à collecter des fonds ou à recruter pour des organisations terroristes.",
+      "Liens vers des sites contenant des images d\"abus sexuels sur mineurs.",
+      "Liens vers des sites vendant des articles mentionnés dans le Règlement sur les produits réglementés.",
+      "Liens vers des contenus qui enfreindraient les règles concernant le harcèlement ou l\"incitation à la haine.",
+      "Liens vers des contenus incitant les spectateurs à commettre des actes violents.",
+      "Liens vers des sites Web ou des applications où figurent des contenus mensongers ou trompeurs présentant un risque important de préjudice majeur.",
+      "Liens vers des sites externes contenant des manifestes d\"assaillants violents."
+    ],
+    "source_url": "https://www.Instagram.com/intl/ALL_fr/howInstagramworks/policies/community-guidelines/"
+  },
+  {
+    "platform": "Instagram",
+    "category": "Contenu sensible",
+    "rule_name": "Sécurité des enfants",
+    "description": "Instagram n\"autorise pas les contenus qui portent atteinte au bien-être émotionnel et physique des mineurs (personnes de moins de 18 ans).",
+    "consequences": [
+      "Suppression du contenu et envoi d\"un e-mail d\"information.",
+      "Si c\"est la première fois, une mise en garde sans sanction pour la chaîne. Possibilité de suivre une formation pour que la mise en garde expire après 90 jours.",
+      "Si trois avertissements en 90 jours, la chaîne pourra être clôturée.",
+      "Clôture de la chaîne ou du compte en cas d\"infractions répétées, d\"abus grave ou si la chaîne a été créée pour enfreindre les règles."
+    ],
+    "examples": [
+      "Sexualisation des mineurs: contenu à caractère sexuel explicite mettant en scène des mineurs, et contenu exploitant sexuellement des mineurs, incluant des scènes de nudité avec des mineurs à des fins humoristiques. Tout contenu comportant des images d\"abus sexuels sur mineurs est signalé au National Center for Missing and Exploited Children.",
+      "Actes nuisibles ou dangereux impliquant des mineurs: contenus montrant un mineur qui participe à des activités dangereuses ou encourageant les mineurs à se livrer à de telles activités, en particulier si un spectateur est en mesure de reproduire l\"acte dangereux ou si les contenus encouragent ou font l\"éloge de l\"acte dangereux. Cela inclut les cascades, les challenges, les défis ou les canulars dangereux, ainsi que la consommation d\"alcool, de vapoteuses, de tabac, de cannabis, ou l\"utilisation inappropriée de feux d\"artifice ou d\"armes à feu sans surveillance.",
+      "Contenu montrant ou prônant des mauvais traitements physiques, sexuels ou émotionnels infligés à un enfant ou la négligence d\"un enfant, y compris la détresse émotionnelle chez les mineurs.",
+      "Contenus faussement adaptés aux familles: contenus qui ciblent les jeunes mineurs et les familles, mais abordent des thèmes non adaptés à ces publics (sexuels, violents, obscènes, procédures médicales, automutilation, utilisation de personnages de films d\"horreur pour adultes, etc.).",
+      "Cyberharcèlement et harcèlement impliquant des mineurs: contenus visant à humilier, tromper ou insulter un mineur, divulguant des informations personnelles, comportant une sexualisation, ou encourageant d\"autres personnes à l\"intimidation ou au harcèlement."
+    ],
+    "source_url": "https://www.Instagram.com/intl/ALL_fr/howInstagramworks/policies/community-guidelines/"
+  },
+  {
+    "platform": "Instagram",
+    "category": "Spam et pratiques trompeuses",
+    "rule_name": "Spam",
+    "description": "Instagram interdit le contenu qui envoie en masse des messages non sollicités ou du contenu répétitif destiné à manipuler les systèmes ou à déranger les utilisateurs.",
+    "consequences": [
+      "Suppression du contenu et envoi d'un e-mail d'information.",
+      "Mise en garde en cas de première infraction avec possibilité de formation pour lever l'avertissement après 90 jours.",
+      "Clôture de la chaîne si plusieurs avertissements sont émis dans les 90 jours.",
+      "Clôture immédiate en cas d'abus grave ou d'usage répété."
+    ],
+    "examples": [
+      "Envoi massif de commentaires identiques ou très similaires sur plusieurs vidéos.",
+      "Publication répétitive de vidéos ou de messages non pertinents dans le but de spammer.",
+      "Utilisation abusive de balises, titres ou descriptions dans plusieurs contenus pour tromper les algorithmes.",
+      "Chaînes créées uniquement pour spammer ou diffuser du contenu non sollicité."
+    ],
+    "source_url": "https://www.Instagram.com/intl/ALL_fr/howInstagramworks/policies/community-guidelines/"
+  }
+]
+

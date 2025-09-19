@@ -1,0 +1,87 @@
+[
+  {
+    "platform": "TikTok",
+    "category": "Intégrité et authenticité",
+    "rule_name": "Faux intérêt accordé au contenu",
+    "description": "Tout contenu qui trompe ou manipule les autres personnes dans le but d'augmenter artificiellement l'engagement (vues, mentions J'aime, abonnés, etc.) est interdit. Par exemple, les promesses de type 'j'aime contre j'aime' ou d'autres fausses incitations à visionner un contenu sont interdites.",
+    "consequences": [
+      "Suppression du contenu incriminé.",
+      "Suspension ou bannissement du compte en cas de récidive ou d'abus grave."
+    ],
+    "examples": [
+      "Vidéo promouvant l'achat de vues ou de mentions J'aime.",
+      "Créateur qui incite à acheter des abonnés ou à utiliser des services de bots pour gonfler l'engagement.",
+      "Contenu proposant des échanges de likes ('j'aime contre j'aime') pour augmenter artificiellement les statistiques.",
+      "Vidéo redirigeant vers un site tiers de trafic artificiel."
+    ],
+    "source_url": "https://www.tiktok.com/community-guidelines/en"
+  },
+  {
+    "platform": "TikTok",
+    "category": "Spam et comportement frauduleux",
+    "rule_name": "Usurpation d'identité",
+    "description": "L'usurpation d'identité est interdite sur TikTok. Aucun compte ne doit se faire passer pour une autre personne ou organisation en utilisant son nom, son image ou ses informations personnelles sans indiquer clairement qu'il s'agit d'une parodie, d'un fan ou d'un compte fictif.",
+    "consequences": [
+      "Suppression du compte en cas d'usurpation avérée.",
+      "Bannissement immédiat du compte pour toute violation grave de cette règle."
+    ],
+    "examples": [
+      "Créer un compte utilisant le nom et la photo de profil d'une célébrité ou d'une marque sans autorisation.",
+      "Monter une vidéo en se faisant passer pour un autre utilisateur pour tromper les abonnés.",
+      "Réutiliser le logo ou l'identité d'une organisation dans le but de faire croire à une affiliation officielle."
+    ],
+    "source_url": "https://www.tiktok.com/community-guidelines/en"
+  },
+  {
+    "platform": "TikTok",
+    "category": "Spam et comportement frauduleux",
+    "rule_name": "Liens externes",
+    "description": "Les liens menant à des contenus externes qui enfreignent les directives de la communauté (par exemple pornographie, contenu violent, sites malveillants, etc.) sont interdits sur TikTok.",
+    "consequences": [
+      "Suppression de tout contenu contenant un lien interdit.",
+      "Suspension temporaire ou permanente du compte en cas de violation grave."
+    ],
+    "examples": [
+      "Liens vers des sites pornographiques ou à caractère sexuel explicite.",
+      "Liens vers des sites malveillants, de hameçonnage ou distribuant des logiciels indésirables.",
+      "Liens vers du contenu audiovisuel piraté (films, musiques, logiciels, etc.).",
+      "Liens vers des sites promouvant la violence, la haine ou le terrorisme.",
+      "Liens vers du contenu démontrant des abus sexuels sur des mineurs."
+    ],
+    "source_url": "https://www.tiktok.com/community-guidelines/en"
+  },
+  {
+    "platform": "TikTok",
+    "category": "Sécurité et bien-être des mineurs",
+    "rule_name": "Abus sexuels et physiques à l'égard des mineurs",
+    "description": "TikTok interdit strictement tout contenu exploitant ou abusant des mineurs. Cela inclut la pornographie infantile (CSAM), la prédation sexuelle (grooming), la sextorsion, les sollicitations sexuelles, ainsi que tout abus physique ou psychologique à l'encontre des enfants.",
+    "consequences": [
+      "Suppression immédiate du contenu inapproprié et signalement aux autorités (NCMEC aux États-Unis).",
+      "Bannissement définitif du compte pour toute violation de ces règles."
+    ],
+    "examples": [
+      "Tout contenu pornographique ou à caractère sexuel mettant en scène des mineurs.",
+      "Images ou vidéos d'abus sexuels ou de maltraitance physique infligés à des enfants.",
+      "Scènes montrant des mineurs participant à des défis dangereux ou nuisibles.",
+      "Cyberharcèlement ciblant un mineur ou encourageant des actes nuisibles à son égard."
+    ],
+    "source_url": "https://www.tiktok.com/community-guidelines/en"
+  },
+  {
+    "platform": "TikTok",
+    "category": "Spam et comportement frauduleux",
+    "rule_name": "Spam",
+    "description": "Le spam est interdit sur TikTok. Cela inclut l'envoi massif de messages ou de commentaires non sollicités ainsi que la publication répétitive de contenus non pertinents destinés à déranger les utilisateurs ou à tromper les algorithmes.",
+    "consequences": [
+      "Suppression du contenu spam.",
+      "Restriction ou bannissement du compte en cas de récidive."
+    ],
+    "examples": [
+      "Envoi massif de commentaires identiques sur plusieurs vidéos.",
+      "Publication répétitive de vidéos ou messages hors sujet dans le but de spammer.",
+      "Abus de hashtags, titres ou descriptions pour détourner les systèmes de recommandation.",
+      "Comptes créés uniquement pour diffuser du spam ou du contenu non sollicité."
+    ],
+    "source_url": "https://www.tiktok.com/community-guidelines/en"
+  }
+]

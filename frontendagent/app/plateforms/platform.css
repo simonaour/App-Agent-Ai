@@ -1,0 +1,81 @@
+.platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+  gap: 16px;
+}
+
+.platform-card {
+
+  border-radius: 8px;
+  height: auto; /* Hauteur fixe pour que ça s'aligne bien */
+  display: flex;
+  
+}
+
+.platform-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Sépare haut et bas */
+  align-items: center;
+  padding: 12px;
+  width: 100%;
+}
+
+.platform-logo img {
+  display: block;
+  width: 150px;
+  height: 70px;
+}
+
+.platform-info {
+  text-align: center;
+}
+
+.platform-info h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.platform-info p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #666;
+}
+.select-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease;
+}
+
+/* YouTube */
+.youtube-btn {
+  background-color: #ff0000;
+  color: white;
+}
+.youtube-btn:hover {
+  background-color: #cc0000;
+}
+
+/* TikTok */
+.tiktok-btn {
+  background-color: #000000;
+  color: white;
+}
+.tiktok-btn:hover {
+  background-color: #333333;
+}
+
+/* Instagram */
+.instagram-btn {
+  background-color: #833ab4; /* Mauve */
+  color: white;
+}
+.instagram-btn:hover {
+  background-color: #6f2f9f;
+}
